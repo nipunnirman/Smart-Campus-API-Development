@@ -1,8 +1,16 @@
 # Smart Campus API (JAX-RS Jersey + Tomcat)
 
-This project implements Day 1 and Day 2 of the coursework:
+R.M.Nipun Nirman
+UOW - w2151918
+IIT - 20241764
+Module - Client Server Architecture
+
+This project implements the coursework in phases:
 - Day 1: Maven + Jersey setup, JAX-RS application config, discovery endpoint
 - Day 2: Room management endpoints with safe deletion business rule
+- Day 3: Sensor management, room linking validation, and filtering
+- Day 4: Sensor reading sub-resources and current value sync
+- Day 5: Exception mappers and logging filters
 
 ## Tech Stack
 - Java 17
@@ -23,6 +31,13 @@ This project implements Day 1 and Day 2 of the coursework:
 - `POST /api/v1/rooms`
 - `GET /api/v1/rooms/{roomId}`
 - `DELETE /api/v1/rooms/{roomId}`
+
+### Sensors
+- `GET /api/v1/sensors`
+- `GET /api/v1/sensors?type=CO2`
+- `POST /api/v1/sensors`
+- `GET /api/v1/sensors/{sensorId}/readings`
+- `POST /api/v1/sensors/{sensorId}/readings`
 
 ## Build
 
@@ -73,3 +88,9 @@ If attempted, API returns HTTP `409 Conflict` using `RoomNotEmptyExceptionMapper
 ## Notes
 - The current implementation is intentionally in-memory to satisfy coursework constraints.
 - Sensor resources (Day 3+) will link into the room `sensorIds` list.
+
+## Student Details
+- Name: R.M.Nipun Nirman
+- UOW: w2151918
+- IIT: 20241764
+- Module: Client Server Architecture

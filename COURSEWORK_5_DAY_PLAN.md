@@ -1,5 +1,10 @@
 # 5-Day Execution Plan - Smart Campus JAX-RS Coursework
 
+R.M.Nipun Nirman
+UOW - w2151918
+IIT - 20241764
+Module - Client Server Architecture
+
 This plan is designed for your exact coursework constraints:
 - JAX-RS (Jersey) only
 - Servlet container: Tomcat
